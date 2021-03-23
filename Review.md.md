@@ -28,13 +28,11 @@
 
 ![https://raw.githubusercontent.com/MaxRusov/far-plugins/master/Review/Review/Image/Sample.png](https://raw.githubusercontent.com/MaxRusov/far-plugins/master/Review/Review/Image/Sample.png)
 
-
-
-
 Поддерживаемые форматы
 
 ![http://far-plugins.googlecode.com/svn/trunk/Review/Image/Sample2.png](http://far-plugins.googlecode.com/svn/trunk/Review/Image/Sample2.png)
 
+![https://raw.githubusercontent.com/MaxRusov/far-plugins/master/Review/Review/Image/Sample2.png](https://raw.githubusercontent.com/MaxRusov/far-plugins/master/Review/Review/Image/Sample2.png)
 
 ---
 
